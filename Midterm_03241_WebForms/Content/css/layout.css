@@ -1,0 +1,12 @@
+body { font-family: "Segoe UI", Arial, sans-serif; }
+.site-navbar { min-height: 76px; }
+.navbar-logo { width: 44px; height: 44px; object-fit: contain; }
+.navbar-brand { font-weight: 700; }
+.library-theme .site-navbar, .library-theme .site-footer { background: #19131f; color: #fff; }
+.library-theme .brand-accent, .library-theme .navbar .nav-link:hover, .library-theme .navbar .nav-link.active { color: #ffbd45; }
+.tech-theme .site-navbar, .tech-theme .site-footer { background: #071d3b; color: #fff; }
+.tech-theme .brand-accent, .tech-theme .navbar .nav-link:hover, .tech-theme .navbar .nav-link.active { color: #35adff; }
+.site-navbar .nav-link { color: #eee; }
+.site-footer { font-size: .9rem; }
+.form-card { max-width: 780px; margin: auto; }
+.table-actions { white-space: nowrap; }

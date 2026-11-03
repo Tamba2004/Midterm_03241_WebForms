@@ -1,0 +1,25 @@
+/* BookManager - ASP.NET MVC 5 homepage */
+.home-page { --accent: #f5ae25; --ink: #ffffff; --muted: #e5e5e5; }
+.home-hero { position:relative; isolation:isolate; min-height:560px; display:flex; align-items:center; overflow:hidden; background:#18100e; }
+.hero-photo { position:absolute; z-index:-2; top:0; right:0; width:60%; height:100%; background:url('../../images/hero.jpg') center center/cover no-repeat; }
+.home-hero::after { content:""; position:absolute; z-index:-1; inset:0; background:linear-gradient(90deg,#16100f 0%,#16100f 34%,rgba(22,16,15,.88) 49%,rgba(22,16,15,.12) 100%); }
+.hero-content { width:100%; padding-top:90px; padding-bottom:90px; }
+.hero-copy { max-width:570px; color:var(--ink); }
+.hero-eyebrow { font-size:.8rem; font-weight:800; letter-spacing:.16em; color:var(--accent); }
+.hero-copy h1 { font-size:clamp(2.5rem,5vw,4.2rem); font-weight:800; line-height:1.12; margin:20px 0; }
+.hero-copy p { font-size:1.15rem; line-height:1.65; color:var(--muted); max-width:520px; }
+.hero-actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:30px; }
+.btn-hero-primary, .btn-hero-outline { padding:13px 25px; border-radius:7px; font-weight:700; text-decoration:none; }
+.btn-hero-primary { background:var(--accent); color:#1a140b; border:2px solid var(--accent); }
+.btn-hero-primary:hover { filter:brightness(.9); color:#1a140b; }
+.btn-hero-outline { border:2px solid currentColor; color:var(--ink); }
+.btn-hero-outline:hover { background:var(--ink); color:#18100e; }
+.home-features { padding-top:72px; padding-bottom:85px; text-align:center; }
+.home-features h2 { font-size:2rem; font-weight:800; }
+.home-features > p { color:#64748b; }
+.feature-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:34px; }
+.feature-card { background:#fff; border:1px solid #e5e7eb; border-radius:14px; padding:28px 22px; box-shadow:0 6px 24px rgba(0,0,0,.04); }
+.feature-icon { font-size:2rem; }
+.feature-card h3 { font-size:1.2rem; margin-top:12px; font-weight:700; }
+.feature-card p { color:#64748b; margin:0; }
+@media (max-width:767px) { .home-hero { min-height:540px; } .hero-photo { width:100%; opacity:.32; } .home-hero::after { background:rgba(22,16,15,.74); } .hero-content { padding-top:65px; padding-bottom:65px; } .feature-grid { grid-template-columns:1fr; } }
